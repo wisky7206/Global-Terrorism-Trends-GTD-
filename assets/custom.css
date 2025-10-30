@@ -1,0 +1,21 @@
+/* Region dropdown options: black text on light background */
+#region-filter .Select-menu-outer {
+	background-color: #ffffff;
+	border: 1px solid #444;
+}
+
+#region-filter .Select-option,
+#region-filter .VirtualizedSelectOption {
+	color: #000000;
+}
+
+#region-filter .Select-option.is-focused,
+#region-filter .VirtualizedSelectOption.is-focused {
+	background-color: #f2f2f2;
+}
+
+#region-filter .Select-option.is-selected,
+#region-filter .VirtualizedSelectOption.is-selected {
+	background-color: #e6e6e6;
+	color: #000000;
+}
